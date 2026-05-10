@@ -1,0 +1,18 @@
+{
+  "scripts": {
+    "test": "mocha"
+  },
+  "devDependencies": {
+    "mocha": "^11.7.5"
+  },
+  "name": "projeto-login",
+  "version": "1.0.0",
+  "description": "Projeto simples desenvolvido para demonstrar conhecimentos em:",
+  "main": "login.js",
+  "directories": {
+    "test": "test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
