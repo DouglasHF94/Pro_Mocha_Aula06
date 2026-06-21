@@ -1,0 +1,157 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 4,
+    "passes": 4,
+    "pending": 0,
+    "failures": 0,
+    "start": "2026-06-21T20:53:46.089Z",
+    "end": "2026-06-21T20:53:46.094Z",
+    "duration": 5,
+    "testsRegistered": 4,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "5f726119-639e-499a-a568-31c9673ad2a0",
+      "title": "",
+      "fullFile": "C:\\Users\\Administrador\\Desktop\\Pro_Ci_CD_Goku\\Pro_Mocha_Aula06\\test\\login.test.js",
+      "file": "\\test\\login.test.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "9afd9e2f-262d-491f-aeb3-46fd1e76afa0",
+          "title": "Testes de Login",
+          "fullFile": "C:\\Users\\Administrador\\Desktop\\Pro_Ci_CD_Goku\\Pro_Mocha_Aula06\\test\\login.test.js",
+          "file": "\\test\\login.test.js",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Deve realizar login com sucesso",
+              "fullTitle": "Testes de Login Deve realizar login com sucesso",
+              "timedOut": false,
+              "duration": 0,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "const resultado = fazerLogin(\n            'douglas@email.com',\n            '123456'\n        );\n        assert.strictEqual(\n            resultado,\n            'Login realizado com sucesso'\n        );",
+              "err": {},
+              "uuid": "4622b25f-d894-4d80-be8d-d90888b126de",
+              "parentUUID": "9afd9e2f-262d-491f-aeb3-46fd1e76afa0",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Deve informar credencial expirada",
+              "fullTitle": "Testes de Login Deve informar credencial expirada",
+              "timedOut": false,
+              "duration": 0,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "const resultado = fazerLogin(\n            'maria@email.com',\n            'senha123'\n        );\n        assert.strictEqual(\n            resultado,\n            'Renove suas credenciais'\n        );",
+              "err": {},
+              "uuid": "3cc6b028-8220-449e-a2e5-edb3c93dcee8",
+              "parentUUID": "9afd9e2f-262d-491f-aeb3-46fd1e76afa0",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Deve informar usuário não encontrado",
+              "fullTitle": "Testes de Login Deve informar usuário não encontrado",
+              "timedOut": false,
+              "duration": 0,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "const resultado = fazerLogin(\n            'naoexiste@email.com',\n            '123456'\n        );\n        assert.strictEqual(\n            resultado,\n            'Usuário não encontrado'\n        );",
+              "err": {},
+              "uuid": "ce4a06be-4ce1-4d2c-9740-122c31502937",
+              "parentUUID": "9afd9e2f-262d-491f-aeb3-46fd1e76afa0",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Deve informar senha incorreta",
+              "fullTitle": "Testes de Login Deve informar senha incorreta",
+              "timedOut": false,
+              "duration": 0,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "const resultado = fazerLogin(\n            'douglas@email.com',\n            'senhaErrada'\n        );\n        assert.strictEqual(\n            resultado,\n            'Senha incorreta'\n        );",
+              "err": {},
+              "uuid": "0240fbf3-103d-46e7-84dd-a564573c6e55",
+              "parentUUID": "9afd9e2f-262d-491f-aeb3-46fd1e76afa0",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "4622b25f-d894-4d80-be8d-d90888b126de",
+            "3cc6b028-8220-449e-a2e5-edb3c93dcee8",
+            "ce4a06be-4ce1-4d2c-9740-122c31502937",
+            "0240fbf3-103d-46e7-84dd-a564573c6e55"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 0,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "11.7.5"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": null,
+      "version": "6.3.2"
+    }
+  }
+}

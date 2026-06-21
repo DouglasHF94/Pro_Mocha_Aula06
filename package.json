@@ -1,9 +1,11 @@
 {
   "scripts": {
-    "test": "mocha"
+  "test": "mocha",
+  "report": "mocha --reporter mochawesome"
   },
   "devDependencies": {
-    "mocha": "^11.7.5"
+    "mocha": "^11.7.5",
+    "mochawesome": "^7.1.4"
   },
   "name": "projeto-login",
   "version": "1.0.0",

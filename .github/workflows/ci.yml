@@ -1,0 +1,38 @@
+name: Pipeline CI
+
+on:
+  push:
+    branches:
+      - main
+
+  workflow_dispatch:
+
+  schedule:
+    - cron: '0 12 * * 1'
+
+jobs:
+  testes:
+
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: Checkout do projeto
+        uses: actions/checkout@v4
+
+      - name: Configurar Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Instalar dependências
+        run: npm install
+
+      - name: Executar testes
+        run: npm run report
+
+      - name: Publicar relatório
+        uses: actions/upload-artifact@v4
+        with:
+          name: Relatorio-Testes
+          path: mochawesome-report/
